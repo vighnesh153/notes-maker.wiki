@@ -1,6 +1,6 @@
 ### Folders endpoints
-
 path: `/folders`
+
 1. Read folder
     - sub-path: `/<FOLDER-ID`
     - method: `GET`
@@ -15,7 +15,7 @@ path: `/folders`
     ```json
       {
         "name": "<FOLDER-NAME>",
-        "parent_id": "<PARENT-FOLDER-ID>",
+        "parent_folder_id": "<PARENT-FOLDER-ID>",
       }
     ```
 
@@ -25,11 +25,67 @@ path: `/folders`
     - body: 
     ```json
     {
-      "name": "<NEW-FOLDER-NAME>" 
+      "new_name": "<NEW-FOLDER-NAME>" 
     }
     ```
 
-1. Delete folders
+1. Delete folder
     - sub-path: `/<FOLDER-ID`
     - method: `DELETE`
+
+
+### Files endpoint
+path: `/files`
+
+1. Read file
+    - sub-path: `/<FILE-ID`
+    - method: `GET`
+
+1. Create new file.
+    - method: 'POST'
+    - body: 
+    ```json
+    {
+      "name": "<FILE-NAME>",
+      "parent_folder_id": "<PARENT-FOLDER-ID>"
+    }
     ```
+
+1. Update file name.
+    - sub-path: `/<FILE-ID`
+    - method: 'PATCH'
+    - body: 
+    ```json
+    {
+      "new_name": "<NEW-FILE-NAME>"
+    }
+    ```
+
+1. Update files' content.
+    - sub-path: `/content`
+    - method: 'PATCH'
+    - body: 
+    ```json
+    [
+      {
+        "file_id": "<FILE-ID>,
+        "content": "<CONTENT-OF-THE-FILE>"
+      },
+      {
+        "file_id": "<FILE-ID>,
+        "content": "<CONTENT-OF-THE-FILE>"
+      },
+      {
+        "file_id": "<FILE-ID>,
+        "content": "<CONTENT-OF-THE-FILE>"
+      },
+      ...
+    ]
+    ```
+
+1. Delete file.
+    - sub-path: `/<FILE-ID`
+    - method: 'DELETE'
+
+
+### Auth endpoints
