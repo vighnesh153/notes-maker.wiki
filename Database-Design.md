@@ -8,10 +8,10 @@
 * name: string
 * parent (`NULL` if `exists in root` else `ID_OF_PARENT_FOLDER`)
 * children: `[]{ type: 'FOLDER'|'FILE', id: ID_OF_FOLDER_OR_FILE }`
-* is_private: boolean
+* section: `public` | `private`
 
 ### Files
 * name: string
 * parent (`NULL` if `exists in root` else `ID_OF_PARENT_FOLDER`)
 * content: text
-* is_private: boolean
+* section: `public` | `private`
