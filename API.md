@@ -68,15 +68,15 @@ path: `/files`
     ```json
     [
       {
-        "file_id": "<FILE-ID>,
+        "file_id": "<FILE-ID>",
         "content": "<CONTENT-OF-THE-FILE>"
       },
       {
-        "file_id": "<FILE-ID>,
+        "file_id": "<FILE-ID>",
         "content": "<CONTENT-OF-THE-FILE>"
       },
       {
-        "file_id": "<FILE-ID>,
+        "file_id": "<FILE-ID>",
         "content": "<CONTENT-OF-THE-FILE>"
       },
       ...
