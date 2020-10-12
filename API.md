@@ -89,3 +89,8 @@ path: `/files`
 
 
 ### Auth endpoints
+path: `/auth`
+
+1. Github sign in
+    - subpath: `/github`
+    - method: 
