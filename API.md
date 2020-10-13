@@ -1,3 +1,5 @@
+Root path: `/api/`
+
 ### Folders endpoints
 path: `/folders`
 
@@ -42,7 +44,7 @@ path: `/files`
     - method: `GET`
 
 1. Create new file.
-    - method: 'POST'
+    - method: `POST`
     - body: 
     ```json
     {
@@ -53,7 +55,7 @@ path: `/files`
 
 1. Update file name.
     - sub-path: `/<FILE-ID`
-    - method: 'PATCH'
+    - method: `PATCH`
     - body: 
     ```json
     {
@@ -63,7 +65,7 @@ path: `/files`
 
 1. Update files' content.
     - sub-path: `/content`
-    - method: 'PATCH'
+    - method: `PATCH`
     - body: 
     ```json
     [
@@ -85,12 +87,20 @@ path: `/files`
 
 1. Delete file.
     - sub-path: `/<FILE-ID`
-    - method: 'DELETE'
+    - method: `DELETE`
 
 
 ### Auth endpoints
-path: `/auth`
+path: `/oauth`
 
 1. Github sign in
     - subpath: `/github`
-    - method: 
+    - method: `GET`
+    
+    - Callback URL:
+        - subpath: `/github/complete`
+        - method: `GET`
+
+    - on success, redirect to `/` (endpoint in the frontend side)
+    - on failure, redirect to `/login?error=someErrorMessage` (endpoint in the frontend side)
+        
