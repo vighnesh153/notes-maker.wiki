@@ -7,7 +7,6 @@
 ### Folders
 * name: string
 * parent (`NULL` if `exists in root` else `ID_OF_PARENT_FOLDER`)
-* children: `[]{ type: 'FOLDER'|'FILE', id: ID_OF_FOLDER_OR_FILE }`
 * section: `public` | `private`
 
 ### Files
